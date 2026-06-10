@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atamert Metin | Industrial Designer Portfolio</title>
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="Portfolio of Atamert Metin, a next-generation Industrial & Product Designer. Showcasing concepts in automotive, yachting, modular furniture, and consumer drones.">
+    <meta name="keywords" content="Atamert Metin, Industrial Design, Product Design, Portfolio, Transportation Design, Rhino, KeyShot, Zestation, Venture">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="lang-en dark-theme">
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-follower"></div>
+
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">A</span>TAMERT<span class="logo-sub">.</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#projects" data-lang-en="Projects" data-lang-tr="Projeler">Projects</a>
+                <a href="#about" data-lang-en="About" data-lang-tr="Hakkımda">About</a>
+                <a href="#cv" data-lang-en="Resume" data-lang-tr="Özgeçmiş">Resume</a>
+                <a href="#contact" data-lang-en="Contact" data-lang-tr="İletişim">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="action-btn" id="lang-toggle" title="Switch Language" style="width: auto; padding: 0 12px; font-size: 0.8rem; gap: 4px;">
+                    <span class="lang-en-label">EN</span>
+                    <span style="opacity: 0.3;">/</span>
+                    <span class="lang-tr-label">TR</span>
+                </button>
+                <button class="action-btn" id="theme-toggle" title="Toggle Theme"><i class="fa-solid fa-sun"></i></button>
+                <button class="mobile-nav-toggle"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav-overlay">
+        <nav class="mobile-nav-links">
+            <a href="#projects" data-lang-en="Projects" data-lang-tr="Projeler">Projects</a>
+            <a href="#about" data-lang-en="About" data-lang-tr="Hakkımda">About</a>
+            <a href="#cv" data-lang-en="Resume" data-lang-tr="Özgeçmiş">Resume</a>
+            <a href="#contact" data-lang-en="Contact" data-lang-tr="İletişim">Contact</a>
+        </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="hero-bg-grid"></div>
+        <div class="hero-radial-overlay"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-tagline fade-in">
+                    <span class="badge" data-lang-en="Industrial & Product Design" data-lang-tr="Endüstriyel & Ürün Tasarımı">Industrial & Product Design</span>
+                </div>
+                <h1 class="hero-title fade-in delay-1">
+                    Atamert Metin
+                </h1>
+                <h2 class="hero-subtitle fade-in delay-2">
+                    <span data-lang-en="Designing mobility, products, and experiences." data-lang-tr="Mobilite, ürünler ve deneyimler tasarlıyorum.">Designing mobility, products, and experiences.</span>
+                </h2>
+                <p class="hero-desc fade-in delay-3" data-lang-en="Translating conceptual complexity into clean, human-centered industrial solutions. Focused on transportation, smart furniture, and future mobility." data-lang-tr="Kavramsal karmaşıklığı temiz, insan odaklı endüstriyel çözümlere dönüştürüyorum. Ulaşım, akıllı mobilya ve geleceğin mobilitesi üzerine odaklıyım.">
+                    Translating conceptual complexity into clean, human-centered industrial solutions. Focused on transportation, smart furniture, and future mobility.
+                </p>
+                <div class="hero-actions fade-in delay-4">
+                    <a href="#projects" class="btn primary-btn">
+                        <span data-lang-en="View Works" data-lang-tr="Projeleri Gör">View Works</span> <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn secondary-btn">
+                        <span data-lang-en="Let's Talk" data-lang-tr="İletişime Geç">Let's Talk</span>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual fade-in delay-3">
+                <div class="visual-card-wrapper">
+                    <div class="visual-card">
+                        <!-- We'll use Venture's render 1 as the key hero image background -->
+                        <img src="web_assets/projects/venture/rendering/1.jpg" alt="Venture Motorcycle Concept Hero Rendering" class="hero-render-img">
+                        <div class="visual-card-overlay">
+                            <span class="card-tag">VENTURE</span>
+                            <span class="card-desc" data-lang-en="Adventure Motorcycle Concept" data-lang-tr="Adventure Motosiklet Konsepti">Adventure Motorcycle Concept</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <a href="#projects" class="scroll-down-indicator" title="Scroll Down">
+            <span class="mouse-icon"><span class="wheel"></span></span>
+        </a>
+    </section>
+
+    <!-- Projects Grid Section -->
+    <section class="projects-section" id="projects">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-bg">WORKS</span>
+                    <span class="title-fg" data-lang-en="Selected Projects" data-lang-tr="Seçilmiş Projeler">Selected Projects</span>
+                </h2>
+                <div class="title-line"></div>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- Project 1: Zestation -->
+                <div class="project-card fade-in-scroll" data-project="zestation">
+                    <div class="project-card-image">
+                        <img src="web_assets/projects/zestation/rendering/1.jpg" alt="Zestation Yacht Concept" loading="lazy">
+                        <div class="project-card-mask"></div>
+                    </div>
+                    <div class="project-card-content">
+                        <span class="project-category">YACHT & TRANSPORTATION</span>
+                        <h3 class="project-title">ZESTATION</h3>
+                        <p class="project-summary" data-lang-en="A futuristic premium luxury catamaran concept featuring innovative side outriggers and modern glass cabin wrapping." data-lang-tr="Yenilikçi yan dengeleyiciler ve modern cam kabin kaplaması içeren fütüristik, premium lüks katamaran konsepti.">
+                            A futuristic premium luxury catamaran concept featuring innovative side outriggers.
+                        </p>
+                        <button class="btn project-btn">
+                            <span data-lang-en="Explore Process" data-lang-tr="Süreci Keşfet">Explore Process</span> <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 2: Venture -->
+                <div class="project-card fade-in-scroll" data-project="venture">
+                    <div class="project-card-image">
+                        <img src="web_assets/projects/venture/rendering/2.jpg" alt="Venture Motorcycle Concept" loading="lazy">
+                        <div class="project-card-mask"></div>
+                    </div>
+                    <div class="project-card-content">
+                        <span class="project-category">TRANSPORTATION DESIGN</span>
+                        <h3 class="project-title">VENTURE</h3>
+                        <p class="project-summary" data-lang-en="Futuristic premium adventure motorcycle developed around exploration, emotional mobility, and real-world off-road functionality." data-lang-tr="Keşif, duygusal mobilite ve gerçek dünya arazi fonksiyonelliği etrafında geliştirilen fütüristik premium adventure motosiklet konsepti.">
+                            Futuristic premium adventure motorcycle developed around exploration and emotional mobility.
+                        </p>
+                        <button class="btn project-btn">
+                            <span data-lang-en="Explore Process" data-lang-tr="Süreci Keşfet">Explore Process</span> <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 3: Movo -->
+                <div class="project-card fade-in-scroll" data-project="movo">
+                    <div class="project-card-image">
+                        <img src="web_assets/projects/movo/rendering/1.jpg" alt="Movo Office Furniture Concept" loading="lazy">
+                        <div class="project-card-mask"></div>
+                    </div>
+                    <div class="project-card-content">
+                        <span class="project-category">FURNITURE & WORKSPACE</span>
+                        <h3 class="project-title">MOVO</h3>
+                        <p class="project-summary" data-lang-en="A modular, ergonomic office desk and mobile pedestal system designed for high-collaboration modern workplaces." data-lang-tr="Yüksek iş birliği gerektiren modern çalışma alanları için tasarlanmış modüler, ergonomik ofis masası ve hareketli keson sistemi.">
+                            A modular, ergonomic office desk and mobile pedestal system for modern workplaces.
+                        </p>
+                        <button class="btn project-btn">
+                            <span data-lang-en="Explore Process" data-lang-tr="Süreci Keşfet">Explore Process</span> <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 4: Biovance -->
+                <div class="project-card fade-in-scroll" data-project="biovance">
+                    <div class="project-card-image">
+                        <img src="web_assets/projects/biovance/prototype/1.jpg" alt="Biovance Drone Concept" loading="lazy">
+                        <div class="project-card-mask"></div>
+                    </div>
+                    <div class="project-card-content">
+                        <span class="project-category">CONSUMER TECHNOLOGY</span>
+                        <h3 class="project-title">BIOVANCE</h3>
+                        <p class="project-summary" data-lang-en="Multi-rotor agricultural and cargo drone system optimized for payload capacity, structural durability, and visual styling." data-lang-tr="Yük kapasitesi, yapısal dayanıklılık ve görsel tarz için optimize edilmiş çok rotorlu tarım ve kargo insansız hava aracı sistemi.">
+                            Multi-rotor agricultural and cargo drone system optimized for utility and aesthetics.
+                        </p>
+                        <button class="btn project-btn">
+                            <span data-lang-en="Explore Process" data-lang-tr="Süreci Keşfet">Explore Process</span> <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Immersive Project Details Slide-in Panel -->
+    <div class="project-panel" id="project-detail-panel">
+        <div class="panel-header">
+            <button class="panel-close-btn" id="close-panel" title="Close Panel"><i class="fa-solid fa-xmark"></i></button>
+            <div class="panel-nav">
+                <button class="panel-nav-btn" id="prev-project-btn" title="Previous Project"><i class="fa-solid fa-arrow-left"></i> <span data-lang-en="PREV" data-lang-tr="ÖNCEKİ">PREV</span></button>
+                <button class="panel-nav-btn" id="next-project-btn" title="Next Project"><span data-lang-en="NEXT" data-lang-tr="SONRAKİ">NEXT</span> <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+        </div>
+        
+        <div class="panel-content-wrapper">
+            <!-- Dynamic Content Injected Here -->
+            <div id="dynamic-project-content"></div>
+        </div>
+    </div>
+
+    <!-- About Me Section -->
+    <section class="about-section" id="about">
+        <div class="section-container">
+            <div class="about-grid">
+                <div class="about-visual fade-in-scroll">
+                    <div class="profile-image-container">
+                        <img src="web_assets/profile.jpg" alt="Atamert Metin Profile Photo" class="profile-img">
+                        <div class="profile-frame"></div>
+                    </div>
+                </div>
+                <div class="about-content fade-in-scroll">
+                    <div class="section-header left-align">
+                        <h2 class="section-title">
+                            <span class="title-bg">PROFILE</span>
+                            <span class="title-fg" data-lang-en="About Me" data-lang-tr="Hakkımda">About Me</span>
+                        </h2>
+                        <div class="title-line"></div>
+                    </div>
+                    <p class="about-bio" data-lang-en="A highly motivated and creative industrial design student with a strong passion for product design, product management, and R&D. I possess the ability to combine theoretical knowledge with practical experience to develop innovative and functional solutions. Exploring diverse cultures in the US and Europe has helped me gain a global perspective. As an aspiring designer, I have a deep interest in sketching and modeling, focusing on enhancing both my artistic and technical skills." data-lang-tr="Ürün tasarımı, ürün yönetimi ve Ar-Ge alanlarında güçlü bir tutkuya sahip, son derece motivasyonlu ve yaratıcı bir endüstriyel tasarım öğrencisiyim. Teorik bilgiyi pratik deneyimle birleştirerek yenilikçi ve fonksiyonel çözümler geliştirme becerisine sahibim. Amerika ve Avrupa'daki farklı kültürleri keşfetmek küresel bir bakış açısı kazanmama yardımcı oldu. Tasarımcı olarak, hem sanatsal hem de teknik becerilerimi geliştirmeye odaklanarak eskiz ve modellemeye derin bir ilgi duyuyorum.">
+                        A highly motivated and creative industrial design student with a strong passion for product design, product management, and R&D. I possess the ability to combine theoretical knowledge with practical experience to develop innovative and functional solutions. Exploring diverse cultures in the US and Europe has helped me gain a global perspective. As an aspiring designer, I have a deep interest in sketching and modeling, focusing on enhancing both my artistic and technical skills.
+                    </p>
+                    <div class="about-languages">
+                        <div class="lang-item">
+                            <span class="lang-name" data-lang-en="Turkish" data-lang-tr="Türkçe">Turkish</span>
+                            <span class="lang-level" data-lang-en="Native" data-lang-tr="Anadil">Native</span>
+                        </div>
+                        <div class="lang-item">
+                            <span class="lang-name" data-lang-en="English" data-lang-tr="İngilizce">English</span>
+                            <span class="lang-level" data-lang-en="Fluent" data-lang-tr="Akıcı">Fluent</span>
+                        </div>
+                        <div class="lang-item">
+                            <span class="lang-name" data-lang-en="Italian" data-lang-tr="İtalyanca">Italian</span>
+                            <span class="lang-level" data-lang-en="Limited Working" data-lang-tr="Sınırlı Yetkinlik">Limited Working</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume / CV Section -->
+    <section class="cv-section" id="cv">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-bg">RESUME</span>
+                    <span class="title-fg" data-lang-en="Curriculum Vitae" data-lang-tr="Özgeçmiş">Curriculum Vitae</span>
+                </h2>
+                <div class="title-line"></div>
+            </div>
+            
+            <div class="cv-grid">
+                <!-- Left Column: Education and Certifications -->
+                <div class="cv-col">
+                    <h3 class="cv-col-title" data-lang-en="Education" data-lang-tr="Eğitim"><i class="fa-solid fa-graduation-cap"></i> Education</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <span class="time-period">2020 - 2026</span>
+                            <h4 class="timeline-title" data-lang-en="Bachelor of Industrial Design" data-lang-tr="Endüstriyel Tasarım Lisansı">Bachelor of Industrial Design</h4>
+                            <h5 class="timeline-org" data-lang-en="Izmir University of Economics" data-lang-tr="İzmir Ekonomi Üniversitesi">Izmir University of Economics</h5>
+                            <ul class="timeline-details">
+                                <li data-lang-en="100% English-taught program" data-lang-tr="%100 İngilizce eğitim programı">100% English-taught program</li>
+                                <li data-lang-en="100% Academic Scholarship" data-lang-tr="%100 Başarı Bursu">100% Academic Scholarship</li>
+                                <li data-lang-en="High Honor Student (GPA: 3.27/4)" data-lang-tr="Yüksek Onur Öğrencisi (GNO: 3.27/4)">High Honor Student (GPA: 3.27/4)</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <h3 class="cv-col-title" data-lang-en="Licenses & Certifications" data-lang-tr="Lisans & Sertifikalar"><i class="fa-solid fa-certificate"></i> Licenses & Certifications</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <span class="time-period">2025</span>
+                            <h4 class="timeline-title" data-lang-en="Create in Izmir Furniture Design Creathon" data-lang-tr="İzmir'de Yarat Mobilya Tasarımı Creathonu">Create in Izmir Furniture Design Creathon</h4>
+                            <p class="timeline-org">Participation Certificate</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="time-period">2025</span>
+                            <h4 class="timeline-title" data-lang-en="Digital Future Artificial Intelligence Participation" data-lang-tr="Dijital Gelecek Yapay Zeka Katılımı">Digital Future Artificial Intelligence Participation</h4>
+                            <p class="timeline-org">Yaşar University</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="time-period">2021, 2022, 2024</span>
+                            <h4 class="timeline-title" data-lang-en="Summit 23 Entrepreneurship Participation" data-lang-tr="Summit 23 Girişimcilik Zirvesi Katılımı">Summit 23 Entrepreneurship Participation</h4>
+                            <p class="timeline-org">Istanbul, Turkey</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="time-period">2020 - 2026</span>
+                            <h4 class="timeline-title" data-lang-en="Honor Student Recognition" data-lang-tr="Onur Öğrencisi Başarısı">Honor Student Recognition</h4>
+                            <p class="timeline-org">Izmir University of Economics</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Experience and Skills -->
+                <div class="cv-col">
+                    <h3 class="cv-col-title" data-lang-en="Experience" data-lang-tr="Deneyim"><i class="fa-solid fa-briefcase"></i> Experience</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <span class="time-period" data-lang-en="Mar 2025 - Jun 2025" data-lang-tr="Mar 2025 - Haz 2025">Mar 2025 - Jun 2025</span>
+                            <h4 class="timeline-title" data-lang-en="UI-UX Design Intern" data-lang-tr="UI-UX Tasarım Stajyeri">UI-UX Design Intern</h4>
+                            <h5 class="timeline-org" data-lang-en="Izmir Innovation and Technology A.Ş." data-lang-tr="İzmir İnovasyon ve Teknoloji A.Ş.">Izmir Innovation and Technology A.Ş.</h5>
+                            <ul class="timeline-details">
+                                <li data-lang-en="Concept Development & Ideation – Sketching, brainstorming, creating moodboards, and developing user scenarios." data-lang-tr="Konsept Geliştirme & Fikir Üretimi – Eskiz çizimi, beyin fırtınası, ruh hali panoları (moodboard) oluşturma ve kullanıcı senaryoları geliştirme.">Concept Development & Ideation – Sketching, brainstorming, creating moodboards, and developing user scenarios.</li>
+                                <li data-lang-en="Digital & Physical Design – 3D modeling and designing wireframes, user flows, and interfaces using Figma." data-lang-tr="Dijital & Fiziksel Tasarım – Figma kullanarak 3D modelleme, tel kafes (wireframe), kullanıcı akışları ve arayüz tasarımları yapma.">Digital & Physical Design – 3D modeling and designing wireframes, user flows, and interfaces using Figma.</li>
+                                <li data-lang-en="User Experience & Testing Processes – Designing user flows and scenarios to create experience-driven solutions." data-lang-tr="Kullanıcı Deneyimi & Test Süreçleri – Deneyim odaklı çözümler yaratmak için kullanıcı akışları ve test senaryoları tasarlama.">User Experience & Testing Processes – Designing user flows and scenarios to create experience-driven solutions.</li>
+                                <li data-lang-en="Project Process & Presentation – Communicating design ideas through presentations and fostering collaboration within the team." data-lang-tr="Proje Süreci & Sunum – Tasarım fikirlerini sunumlar aracılığıyla aktarma ve ekip içi iş birliğini teşvik etme.">Project Process & Presentation – Communicating design ideas through presentations and fostering collaboration within the team.</li>
+                            </ul>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="time-period" data-lang-en="Aug 2024 - Aug 2025" data-lang-tr="Ağu 2024 - Ağu 2025">Aug 2024 - Aug 2025</span>
+                            <h4 class="timeline-title" data-lang-en="Student Assistant" data-lang-tr="Öğrenci Asistanı">Student Assistant</h4>
+                            <h5 class="timeline-org" data-lang-en="Izmir University of Economics - Department of Industrial Design" data-lang-tr="İzmir Ekonomi Üniversitesi - Endüstriyel Tasarım Bölümü">Izmir University of Economics - Department of Industrial Design</h5>
+                            <ul class="timeline-details">
+                                <li data-lang-en="Supported academic activities by assisting in course preparation, guiding students on design processes and model-making techniques." data-lang-tr="Ders hazırlıklarına yardımcı olarak, öğrencilere tasarım süreçleri ve model yapım teknikleri konusunda rehberlik ederek akademik faaliyetleri destekleme.">Supported academic activities by assisting in course preparation, guiding students on design processes and model-making techniques.</li>
+                                <li data-lang-en="Maintained the organization and equipment of the department's workshop." data-lang-tr="Bölüm atölyesinin organizasyonunu ve ekipmanlarının düzenini sağlama.">Maintained the organization and equipment of the department's workshop.</li>
+                                <li data-lang-en="Contributed to the organization of department events, exhibitions, and workshops." data-lang-tr="Bölüm etkinlikleri, sergiler ve atölye çalışmalarının organizasyonuna katkıda bulunma.">Contributed to the organization of department events, exhibitions, and workshops.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <h3 class="cv-col-title" data-lang-en="Skills & Toolkit" data-lang-tr="Yetenekler & Araçlar"><i class="fa-solid fa-sliders"></i> Skills & Toolkit</h3>
+                    <div class="skills-wrapper">
+                        <div class="skill-category">
+                            <h4 class="skill-cat-title" data-lang-en="Design Tools & 3D Modeling" data-lang-tr="Tasarım Araçları & 3D Modelleme">Design Tools & 3D Modeling</h4>
+                            <div class="skill-tags">
+                                <span class="tag">Rhinoceros</span>
+                                <span class="tag">Fusion 360</span>
+                                <span class="tag">KeyShot</span>
+                                <span class="tag">Figma</span>
+                                <span class="tag">Procreate</span>
+                                <span class="tag">Adobe Photoshop</span>
+                                <span class="tag">Autodesk Sketchbook</span>
+                                <span class="tag">Canva</span>
+                                <span class="tag">Capcut</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h4 class="skill-cat-title" data-lang-en="Design Competencies" data-lang-tr="Tasarım Yetkinlikleri">Design Competencies</h4>
+                            <div class="skill-tags">
+                                <span class="tag" data-lang-en="Ideation & Concept Development" data-lang-tr="Fikir & Konsept Geliştirme">Ideation & Concept Development</span>
+                                <span class="tag" data-lang-en="Sketching & Visual Thinking" data-lang-tr="Eskiz & Görsel Düşünme">Sketching & Visual Thinking</span>
+                                <span class="tag" data-lang-en="User-Centered Design" data-lang-tr="Kullanıcı Odaklı Tasarım">User-Centered Design</span>
+                                <span class="tag" data-lang-en="Storytelling & Narrative Design" data-lang-tr="Hikaye Anlatımı & Kurgusal Tasarım">Storytelling & Narrative Design</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h4 class="skill-cat-title" data-lang-en="AI Creative Tools" data-lang-tr="Yapay Zeka Tasarım Araçları">AI Creative Tools</h4>
+                            <div class="skill-tags">
+                                <span class="tag">Midjourney</span>
+                                <span class="tag">Vizcom</span>
+                                <span class="tag">ImageFX</span>
+                                <span class="tag">Gemini</span>
+                                <span class="tag">ChatGPT</span>
+                                <span class="tag">Whisk</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="cv-download-wrapper fade-in-scroll">
+                <a href="web_assets/AtamertMetin_CV.pdf" class="btn primary-btn download-btn" download="AtamertMetin_CV.pdf">
+                    <i class="fa-solid fa-file-arrow-down"></i> <span data-lang-en="Download PDF CV" data-lang-tr="Özgeçmişi İndir (PDF)">Download PDF CV</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-bg">CONNECT</span>
+                    <span class="title-fg" data-lang-en="Get in Touch" data-lang-tr="İletişime Geçin">Get in Touch</span>
+                </h2>
+                <div class="title-line"></div>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-info fade-in-scroll">
+                    <h3 class="contact-info-title" data-lang-en="Let's build the future together." data-lang-tr="Geleceği birlikte tasarlayalım.">Let's build the future together.</h3>
+                    <p class="contact-info-desc" data-lang-en="Available for internship opportunities, freelance collaborative projects, product design, transportation modeling, and visual consultation." data-lang-tr="Staj olanakları, serbest zamanlı ortak projeler, ürün tasarımı, ulaşım modellemesi ve görsel danışmanlık için iletişime geçebilirsiniz.">
+                        Available for internship opportunities, freelance collaborative projects, product design, transportation modeling, and visual consultation.
+                    </p>
+                    <div class="contact-details">
+                        <a href="mailto:ata7mert@gmail.com" class="detail-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <div>
+                                <span class="detail-label">Email</span>
+                                <span class="detail-value">ata7mert@gmail.com</span>
+                            </div>
+                        </a>
+                        <a href="tel:+905469337388" class="detail-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <div>
+                                <span class="detail-label" data-lang-en="Mobile" data-lang-tr="Telefon">Mobile</span>
+                                <span class="detail-value">+90 (546) 933 7388</span>
+                            </div>
+                        </a>
+                        <a href="https://www.linkedin.com/in/atamert-metin/" target="_blank" rel="noopener" class="detail-item">
+                            <i class="fa-brands fa-linkedin"></i>
+                            <div>
+                                <span class="detail-label">LinkedIn</span>
+                                <span class="detail-value">linkedin.com/in/atamert-metin</span>
+                            </div>
+                        </a>
+                        <div class="detail-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div>
+                                <span class="detail-label" data-lang-en="Location" data-lang-tr="Konum">Location</span>
+                                <span class="detail-value" data-lang-en="Narlıdere, İzmir, Turkey" data-lang-tr="Narlıdere, İzmir, Türkiye">Narlıdere, İzmir, Turkey</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper fade-in-scroll">
+                    <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent successfully! / Mesaj başarıyla gönderildi!');">
+                        <div class="form-group">
+                            <label for="name" data-lang-en="Name" data-lang-tr="İsim">Name</label>
+                            <input type="text" id="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email" data-lang-en="Email" data-lang-tr="E-posta">Email</label>
+                            <input type="email" id="email" required placeholder="john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="message" data-lang-en="Message" data-lang-tr="Mesaj">Message</label>
+                            <textarea id="message" rows="5" required placeholder="Let's collaborate on..."></textarea>
+                        </div>
+                        <button type="submit" class="btn primary-btn submit-btn">
+                            <span data-lang-en="Send Message" data-lang-tr="Mesaj Gönder">Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p class="copyright">&copy; 2026 Atamert Metin. <span data-lang-en="All Rights Reserved." data-lang-tr="Tüm Hakları Saklıdır.">All Rights Reserved.</span></p>
+            <div class="footer-socials">
+                <a href="https://www.linkedin.com/in/atamert-metin/" target="_blank" rel="noopener" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="mailto:ata7mert@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+                <a href="tel:+905469337388" title="Call"><i class="fa-solid fa-phone"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Zoom Overlay -->
+    <div class="lightbox" id="image-lightbox">
+        <button class="lightbox-close" id="close-lightbox" title="Close"><i class="fa-solid fa-xmark"></i></button>
+        <button class="lightbox-arrow lightbox-prev" id="prev-lightbox" title="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+        <div class="lightbox-img-wrapper">
+            <img src="" alt="Zoomed view" id="lightbox-img">
+            <div class="lightbox-caption" id="lightbox-caption"></div>
+        </div>
+        <button class="lightbox-arrow lightbox-next" id="next-lightbox" title="Next"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
